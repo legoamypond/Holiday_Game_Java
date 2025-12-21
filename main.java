@@ -19,6 +19,23 @@ public class main{
                 System.out.println("Not waking adds your sanity!");
                 checker.chooseOutput(points);  
             }
+            System.out.println("You have two options for breakfast today. Cookies(co) or Carrots(ca). Enter what you want. (co/ca)");
+            String breakie = input.nextLine();
+            if (breakie.equals("co")){
+                points -= 10;
+                System.out.println("TSK TSK TSK, you will suagar crash later. You will loose sanity");
+                checker.chooseOutput(points);
+            }
+            else if (breakie.equals("ca")){
+                points += 10;
+                System.out.println("Wise choice! You won't crash later. Plus you gain sanity!");
+                checker.chooseOutput(points);
+            }
+            else{
+                points -= 10;
+                System.out.println("That was not an option, so you skip breakfast and loose sanity!");
+                checker.chooseOutput(points);
+            } 
             break;
         }
     }
