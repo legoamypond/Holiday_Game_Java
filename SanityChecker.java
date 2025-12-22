@@ -8,5 +8,8 @@ public class SanityChecker{
         if(sanityPoints < 100){
             System.out.println("You have "+ sanityPoints+ " Points!!!! YOU NEED MORE");
         }
+        else{
+            System.out.println("You have " + sanityPoints+ " points!!! YAYYY YOU HAVE ENOUGH");
+        }
     }
 }
