@@ -15,24 +15,24 @@ public class main{
             if (answerAlarm.equals("y")){
                 points -= 10;
                 pass = true;
-                System.out.println("Waking up early detracts from your sanity!");
+                System.out.println("\nWaking up early detracts from your sanity!");
                 checker.chooseOutput(points);
             }
             else{
               points += 10;
-                System.out.println("Not waking adds your sanity!");
+                System.out.println("\nNot waking adds your sanity!");
                 checker.chooseOutput(points);  
             }
-            System.out.println("You have two options for breakfast today. Cookies(co) or Carrots(ca). Enter what you want. (co/ca)");
+            System.out.println("\nYou have two options for breakfast today. Cookies(co) or Carrots(ca). Enter what you want. (co/ca)");
             String breakie = input.nextLine();
             if (breakie.equals("co")){
                 points -= 10;
-                System.out.println("TSK TSK TSK, you will suagar crash later. You will loose sanity");
+                System.out.println("\nTSK TSK TSK, you will suagar crash later. You will loose sanity");
                 checker.chooseOutput(points);
             }
             else if (breakie.equals("ca")){
                 points += 10;
-                System.out.println("Wise choice! You won't crash later. Plus you gain sanity!");
+                System.out.println("\nWise choice! You won't crash later. Plus you gain sanity!");
                 checker.chooseOutput(points);
             }
             else{
@@ -41,7 +41,7 @@ public class main{
                 checker.chooseOutput(points);
             } 
             if(pass == true){
-                System.out.println("You go to school and take your test. Studying that extra bit lets you pass the test! You gain sanity!!");
+                System.out.println("\nYou go to school and take your test. Studying that extra bit lets you pass the test! You gain sanity!!");
                 points += 40;
                 checker.chooseOutput(points);
             }
@@ -53,21 +53,21 @@ public class main{
             System.out.println("\nAfter school you need to go to the mall to get a very importent present for your mom. Do you take the back roads(br) or highway(hw)? (br/hw)");
             String traffic = input.nextLine();
             if(traffic.equals("br")){
-                System.out.println("You do not hit traffic on the way to the mall and get the present!! Giving you sanity!!");
+                System.out.println("\nYou do not hit traffic on the way to the mall and get the present!! Giving you sanity!!");
                 points += 10;
                 checker.chooseOutput(points);
             }
             else if(traffic.equals("hw")){
-                System.out.println("You hit traffic on the way to the mall and don't get the present!! Loosing your sanity!!");
+                System.out.println("\nYou hit traffic on the way to the mall and don't get the present!! Loosing your sanity!!");
                 points -= 10;
                 checker.chooseOutput(points);
             }
             else{
-               System.out.println("The GPS does not understand and takes you to the highway. You hit traffic on the way to the mall and don't get the present!! Loosing your sanity!!");
+               System.out.println("\nThe GPS does not understand and takes you to the highway. You hit traffic on the way to the mall and don't get the present!! Loosing your sanity!!");
                 points -= 10;
                 checker.chooseOutput(points); 
             }
-                System.out.println("It is the end of the day! Lets see if you have enough sanity");
+                System.out.println("\nIt is the end of the day! Lets see if you have enough sanity");
                 if(points<100){
                     System.out.println("You don't have enough!!! Would you like to play again?(y/n)");
                     String again = input.nextLine();
